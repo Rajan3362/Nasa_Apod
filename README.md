@@ -44,3 +44,54 @@ Nasa_Apod/
 
 git clone https://github.com/Rajan3362/Nasa_Apod.git
 cd Nasa_Apod
+## 🚀 Quick Start
+
+### Prerequisites
+- Java 17 or higher
+- Node.js 16 or higher
+- Maven 3.6+
+
+### Installation & Running
+
+1. **Clone the repository**
+
+git clone https://github.com/Rajan3362/Nasa_Apod.git
+cd Nasa_Apod
+
+2. **Start the Backend**
+
+cd nasa-apod-backend
+mvn spring-boot:run
+
+Backend runs on: http://localhost:8080
+
+cd nasa-apod-frontend
+npm install
+npm start
+
+Frontend runs on: http://localhost:3000
+
+ API Endpoints
+Method	      Endpoint	              Description
+GET	      /api/apod/today	        Get today's Astronomy Picture of the Day
+GET	      /api/apod/date/{date}	  Get APOD by specific date (YYYY-MM-DD)
+GET	      /api/apod/recent	      Get last 7 days of APODs
+GET	      /api/apod/range	        Get APODs by date range
+GET	      /api/apod/health	      Health check endpoint
+
+**Configuration**
+Backend Configuration
+Edit: nasa-apod-backend/src/main/resources/application.properties
+
+# NASA API Configuration
+nasa.api.key=DEMO_KEY
+nasa.api.url=https://api.nasa.gov/planetary/apod
+
+# Server Configuration
+server.port=8080
+
+# Cache Configuration
+spring.cache.caffeine.spec=maximumSize=100,expireAfterWrite=1h
+
+# CORS Configuration
+cors.allowed-origins=http://localhost:3000
