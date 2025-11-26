@@ -42,16 +42,5 @@ Nasa_Apod/
 │ └── assets/ # Static Assets
 └── package.json
 
-## 🚀 Quick Start
-
-### Prerequisites
-- Java 17 or higher
-- Node.js 16 or higher
-- Maven 3.6+
-
-### Installation & Running
-
-1. **Clone the repository**
-```bash
 git clone https://github.com/Rajan3362/Nasa_Apod.git
 cd Nasa_Apod
